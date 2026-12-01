@@ -10,7 +10,12 @@ Kale eerste versie van de website van De Koffieboot: een Amsterdamse pont als bu
 - `mensen/`: de mensen (geometrie en texturen)
 
 ## Online
-Via GitHub Pages: Settings > Pages > Deploy from a branch > `main` / root.
+Via GitHub Pages: Settings > Pages > Deploy from a branch > `main` / root. `main` is de live site.
+
+## Samenwerken
+Werk op een eigen branch (`<naam>/<onderwerp>`) en bekijk die via
+`https://raw.githack.com/De-Koffieboot/de-koffieboot/<branch>/index.html`.
+Na overleg gaat een pull request naar `main`. Zie `CLAUDE.md` en `OVERDRACHT.md`.
 
 ## Licenties
 Zie `LICENTIES.md`.
